@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    background: #e5e7eb;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+.contact {
+    text-align: center;
+}
+
+.contact-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    color: white;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.call-btn {
+    background: #2563eb;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.email-btn {
+    background: #1f2937;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 30px 10px;
+    }
+
+    section {
+        padding: 30px 15px;
+    }
+}
